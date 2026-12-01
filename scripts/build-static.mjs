@@ -28,7 +28,7 @@ for (const digest of digests) {
 }
 await writeFile(
   path.join(outputDir, "health.json"),
-  JSON.stringify({ ok: true, digests: digests.length }),
+  JSON.stringify({ ok: true, digests: digests.length, latest: digests[0].date }),
   "utf8",
 );
 console.log(`Built ${digests.length} digest page(s) in ${outputDir}`);
