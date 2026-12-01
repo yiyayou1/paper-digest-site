@@ -1,5 +1,31 @@
 dist/
 site.tar.gz
 node_modules/
+.vercel/
 
-.vercel
+# Local configuration and credentials must never enter the public site repo.
+.env
+.env.*
+!.env.example
+.secrets/
+**/.secrets/
+state/
+**/state/
+downloads/
+**/downloads/
+codex-bridge/
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Local Codex / editor / deployment state.
+.codex/
+**/.codex/
+.vscode/
+.idea/

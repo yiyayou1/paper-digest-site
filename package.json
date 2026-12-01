@@ -5,6 +5,7 @@
   "scripts": {
     "build": "bash scripts/build.sh",
     "build:static": "node scripts/build-static.mjs",
+    "check:secrets": "node scripts/check-no-secrets.mjs",
     "validate": "node scripts/validate-artifact.mjs",
     "preview": "node scripts/preview.mjs",
     "deploy:vercel": "vercel deploy --prod --yes"
